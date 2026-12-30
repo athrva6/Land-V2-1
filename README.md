@@ -1,6 +1,5 @@
 # 🚀 Land Acquisition Delay Prediction Platform
 
-### Smart India Hackathon (SIH) 2026 – Problem Statement PS26017
 
 > **AI-powered Decision Support Platform for Predicting Land Acquisition Delays**
 
@@ -401,5 +400,3 @@ Licensed under the **MIT License**.
 ## ⭐ Support
 
 If you found this project helpful, consider giving it a **⭐ Star** on GitHub.
-
-> **Built with AI, Data Science, and GIS for SIH 2026 by Team Technologic.**
